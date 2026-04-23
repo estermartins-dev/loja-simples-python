@@ -1,0 +1,19 @@
+========================================
+       === Relatório de Vendas ===
+========================================
+  Cliente : Lucca
+  Produto : Pera
+  Quantidade: 5
+  Valor Bruto : R$ 25.00
+  Desconto    : R$ 0.00
+  Valor Final : R$ 25.00
+----------------------------------------
+  Cliente : lo
+  Produto : Pera
+  Quantidade: 1
+  Valor Bruto : R$ 5.00
+  Desconto    : R$ 0.00
+  Valor Final : R$ 5.00
+----------------------------------------
+
+Total arrecadado pela loja: R$ 30.00
